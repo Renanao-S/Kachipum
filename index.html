@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>P/P/T</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="pantalla">
+        <h1>¡Kachipum!</h1>
+        <div class="container">
+            <div class="jugador1">
+                <h2>Jugador 1</h2>
+                <img id="imagenJugador" src="src/piedra.png" alt="">
+                <div class="botones" id="opciones">
+                    <button id="tijera">Tijera</button>
+                    <button id="papel">Papel</button>
+                    <button id="piedra">Piedra</button>
+                </div>
+            </div>
+            <div class="vs">
+                <h1>VS</h1>
+                <h2 id="resultado">Presiona jugar</h2>
+                <button id="jugar">Jugar</button>
+            </div>
+            <div class="jugador2">
+                <h2>Jugador 2</h2>
+                <img id="imagenCPU" src="src/piedra.png" alt="">
+            </div>
+        </div>
+    </div>
+    <script src="interaccion.js"></script>
+</body>
+</html>
